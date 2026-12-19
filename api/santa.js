@@ -108,7 +108,7 @@ export default async function handler(req, res) {
     return res.status(pRes.ok ? 500 : pRes.status).json({ error: pData?.message || pData?.error || "Supabase participants error" });
   }
   return res.json({ room, participants: pData });
-}
+ }
 
   // POST /api/rooms/:code/join -> add name + passkey
   if (parts[0] === "rooms" && action === "join" && req.method === "POST") {
